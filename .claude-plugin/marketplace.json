@@ -1,0 +1,19 @@
+{
+  "name": "unje",
+  "owner": {
+    "name": "Unje",
+    "url": "https://unje.ai.kr"
+  },
+  "metadata": {
+    "description": "Unje group scheduling for Claude"
+  },
+  "plugins": [
+    {
+      "name": "unje",
+      "source": "./",
+      "description": "Schedule group meetings with Unje: create a scheduling link, review replies and confirm a time, or answer a link with your availability.",
+      "category": "productivity",
+      "homepage": "https://unje.ai.kr"
+    }
+  ]
+}
