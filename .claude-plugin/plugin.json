@@ -8,6 +8,9 @@
   },
   "homepage": "https://unje.ai.kr/guide",
   "privacyPolicyUrl": "https://unje.ai.kr/privacy",
+  "termsOfServiceUrl": "https://unje.ai.kr/terms",
+  "documentationUrl": "https://unje.ai.kr/guide",
+  "supportUrl": "https://unje.ai.kr/support",
   "repository": "https://github.com/aseptichc-rgb/unje-claude-plugin",
   "license": "MIT",
   "keywords": [
